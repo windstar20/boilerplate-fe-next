@@ -1,0 +1,26 @@
+node_modules
+dist
+.next
+package.json
+pnpm-lock.yaml
+
+# Generated files
+playwright-report/
+test-results/
+
+# External HTML files
+public/*.html
+docs/*.html
+
+# Windsurf/Specs generated files
+.windsurf/
+specs/
+
+# TinyMCE library files
+public/tinymce/**
+public/**/tinymce/**
+public/**/*.min.js
+
+# iOS/Android build artifacts
+ios/DerivedData/**
+android/**
